@@ -110,6 +110,9 @@ float opSS(float d1, float d2, float k) {
 	return lerp(d2, -d1, h) + k * h * (1.0 - h);
 }
 ```
+![boxspheresmoothSubstraction](https://user-images.githubusercontent.com/49477924/233613851-f7f35830-4686-43cd-8f38-bf67ad23a9a1.gif)
+Here the sphere smoothly dissapears in the cube.
+
 ###Smooth intersection operator
 ```
 float opIS(float d1, float d2, float k) {
@@ -117,3 +120,5 @@ float opIS(float d1, float d2, float k) {
 	return lerp(d2, d1, h) + k * h * (1.0 - h);
 }
 ```
+![boxspheresmoothIntersection](https://user-images.githubusercontent.com/49477924/233614548-53b8631e-77f2-4ac3-8ab0-c51178e798ed.gif)
+Here the sphere smoothly appears when it intersects with the cube.
