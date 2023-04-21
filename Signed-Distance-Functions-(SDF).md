@@ -64,6 +64,7 @@ float opU(float d1, float d2)
 }
 ```
 <img width="189" alt="image" src="https://user-images.githubusercontent.com/49477924/233609171-fa6655e9-7ce6-45eb-807d-7df774a125cc.png">
+
 Both, the box and the sphere are visible here.
 
 
@@ -76,6 +77,7 @@ float opS(float d1, float d2)
 }
 ```
 ![boxsphereSubstraction](https://user-images.githubusercontent.com/49477924/233610181-e57c4ebc-5e50-45e0-810a-58b1706f826d.gif)
+
 The sphere dissapears when it enters the box, the surface gets substracted
 
 ### Intersection
@@ -87,6 +89,7 @@ float opI(float d1, float d2)
 }
 ```
 ![boxsphereIntersection](https://user-images.githubusercontent.com/49477924/233610640-e9393547-7607-4864-a154-ee901c3f24e5.gif)
+
 The sphere becomes visible when it intersects with the box.
 
 
@@ -101,6 +104,7 @@ float opUS(float d1, float d2, float k) {
 }
 ```
 ![boxspheresmoothUnion](https://user-images.githubusercontent.com/49477924/233612731-7b6b0e29-4413-49b6-86ec-a6217a36ba12.gif)
+
 Here the sphere smoothly transitions with the cube.
 
 ###Smooth Substraction operator
@@ -111,6 +115,7 @@ float opSS(float d1, float d2, float k) {
 }
 ```
 ![boxspheresmoothSubstraction](https://user-images.githubusercontent.com/49477924/233613851-f7f35830-4686-43cd-8f38-bf67ad23a9a1.gif)
+
 Here the sphere smoothly dissapears in the cube.
 
 ###Smooth intersection operator
@@ -121,4 +126,5 @@ float opIS(float d1, float d2, float k) {
 }
 ```
 ![boxspheresmoothIntersection](https://user-images.githubusercontent.com/49477924/233614548-53b8631e-77f2-4ac3-8ab0-c51178e798ed.gif)
+
 Here the sphere smoothly appears when it intersects with the cube.
