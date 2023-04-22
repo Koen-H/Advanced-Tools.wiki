@@ -113,12 +113,12 @@ To help understand the raymarching technique I made use of the following resourc
 [Marble Marcher - A Fractal Physics Game](https://www.youtube.com/watch?v=9U0XVdvQwAI)<br>
 [Coding Adventure: Ray Marching](https://www.youtube.com/watch?v=Cp5WWtMoeKg)<br>
 [Ray Marching for Dummies!](https://www.youtube.com/watch?v=PGtv-dBi2wE)<br>
-[Raymarching Shader - Unity CG/C# Tutorial](https://www.youtube.com/watch?v=oPnft4z9iJs&list=PL3POsQzaCw53iK_EhOYR39h1J9Lvg-m-g)
-[Ray Marching Simple Shapes](https://www.youtube.com/watch?v=Ff0jJyyiVyw)
-[Ray Marching, and making 3D Worlds with Math](https://www.youtube.com/watch?v=BNZtUB7yhX4)
-[iquilezles.org - Distfunctions](https://iquilezles.org/articles/distfunctions/)
-[jamie-wong.com - Ray Marching signed Distance function](https://jamie-wong.com/2016/07/15/ray-marching-signed-distance-functions/)
-[adrianb.io - Raymarching](https://adrianb.io/2016/10/01/raymarching.html)
+[Raymarching Shader - Unity CG/C# Tutorial](https://www.youtube.com/watch?v=oPnft4z9iJs&list=PL3POsQzaCw53iK_EhOYR39h1J9Lvg-m-g)<br>
+[Ray Marching Simple Shapes](https://www.youtube.com/watch?v=Ff0jJyyiVyw)<br>
+[Ray Marching, and making 3D Worlds with Math](https://www.youtube.com/watch?v=BNZtUB7yhX4)<br>
+[iquilezles.org - Distfunctions](https://iquilezles.org/articles/distfunctions/)<br>
+[jamie-wong.com - Ray Marching signed Distance function](https://jamie-wong.com/2016/07/15/ray-marching-signed-distance-functions/)<br>
+[adrianb.io - Raymarching](https://adrianb.io/2016/10/01/raymarching.html)<br>
 
 Did these resources help me create the raymarching shader? Yes and no. While some of it helped me create a raymarching shader (see other shader in project). Others helped me actually understand the concept behind it.
 
