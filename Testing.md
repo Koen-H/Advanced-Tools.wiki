@@ -109,7 +109,10 @@ After making the hollowed cube infinite, I accidently tweaked the ball a little 
 I've zoomed in the graph to iteration 20, and it becomes very clear very fast that the framerate drops rapidly, on iteration 80it's already on 37fps and it's still dropping...
 
 # Conclusion
-After testing the raymarching shader and observing the FPS based on the geometry and iteration treshold, I can conclude that the treshold does not matter that much for simple shapes, such as torus, hollowed cubes and boxes themselves. However in the last example it becomes very clear how much the treshold can affect the framerate, why this is the case is shown below in another beautiful example drawing.
+After testing the raymarching shader and observing the FPS based on the geometry and iteration treshold, I can conclude that the treshold does not matter that much for simple shapes, such as torus, hollowed cubes and boxes themselves. However in the last example it becomes very clear how much the treshold can affect the framerate, why this is the case is shown below in another beautiful example drawing.<br>
+<img width="1154" alt="image" src="https://user-images.githubusercontent.com/49477924/233805491-ff9f12e9-b4de-46b3-8200-a12a2008cfd8.png"><br>
+In this drawing, it becomes quite clear that whenever a ray goes past a diamond, a lot of small steps are made causing a whole lot of small calculations. It might be possible that this ray doesn't hit a diamond for a very long distance, or not at all. For this you could tweak the accuracy a bit or shorten the maximum distance of the ray.
+
 
 
 # Resources
