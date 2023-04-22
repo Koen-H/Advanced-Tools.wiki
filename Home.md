@@ -150,8 +150,6 @@ Here the sphere smoothly appears when it intersects with the cube.
 
 
 
-There are a whole lot more distance function available. However, those are beyond my scope.
-
 ## Testing
 
 I'll be testing different geometries rendered with the raymarching shader. Now ofcourse, just one geometry wouldn't provide much of a result, therefore I'll be rendering them multiple times at once.
