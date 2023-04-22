@@ -185,7 +185,7 @@ float distanceField(float3 p) {
     return result;
 }
 ```
-The camera is placed in the direct center of the all of them, and we are slowly increases the raymarching iterations treshold by one.
+The camera is placed in the direct center of all of them, and we are slowly increases the raymarching iterations treshold by one.
 <img width="420" alt="image" src="https://user-images.githubusercontent.com/49477924/233786329-cf6f9df0-082a-4a70-9882-f604746fa4ca.png">
 <img width="420" alt="image" src="https://user-images.githubusercontent.com/49477924/233787808-c72c5542-b046-4708-aa13-57758a6f637f.png">
 <img width="420" alt="image" src="https://user-images.githubusercontent.com/49477924/233787945-1bde60b9-4afe-400a-a843-35cf097414aa.png">
