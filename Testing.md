@@ -1,7 +1,7 @@
 ## Testing
 
 I'll be testing different geometries rendered with the raymarching shader. Now ofcourse, just one geometry wouldn't provide much of a result, therefore I'll be rendering a whole lot of them at once.
-I'll slowly increase the amount of iterations the raymarching shader is allowed.
+I'll slowly increase the amount of iterations the raymarching shader is allowed and calculate the average fps during that iteration.
 
 
 The testing will be performed on my laptop, with a 4k screen attached to it.<br>
@@ -27,9 +27,11 @@ float distanceField(float3 p) {
 }
 ```
 The camera is placed in the direct center of the all of them, and we are slowly increases the raymarching iterations treshold by one.
-<img width="321" alt="image" src="https://user-images.githubusercontent.com/49477924/233786329-cf6f9df0-082a-4a70-9882-f604746fa4ca.png">
+<img width="420" alt="image" src="https://user-images.githubusercontent.com/49477924/233786329-cf6f9df0-082a-4a70-9882-f604746fa4ca.png">
 <img width="420" alt="image" src="https://user-images.githubusercontent.com/49477924/233787808-c72c5542-b046-4708-aa13-57758a6f637f.png">
 <img width="420" alt="image" src="https://user-images.githubusercontent.com/49477924/233787945-1bde60b9-4afe-400a-a843-35cf097414aa.png">
+<img width="420" alt="image" src="https://user-images.githubusercontent.com/49477924/233799283-e46b8110-1a66-4efa-8807-59ccdcccc03b.png">
+
 
 ### Next up, a smooth HexagonalPrism
 ```
@@ -77,17 +79,33 @@ float distanceField(float3 p){
 <img width="420" alt="image" src="https://user-images.githubusercontent.com/49477924/233793740-311ae925-1b1c-4573-b683-e8e433e90b56.png">
 <img width="420" alt="image" src="https://user-images.githubusercontent.com/49477924/233793752-142aaee2-9485-4539-b8a5-9bfdd7f2eda1.png">
 <img width="420" alt="image" src="https://user-images.githubusercontent.com/49477924/233793768-ee0f2482-bf64-49bd-84f5-908aeb2eaa0d.png">
-Now I know, the box is a very basic geometry. HOWEVER I do want to point out the last graph (zoomed at 40). While they do look the same on first glance, there's a clear difference in FPS when compared to the thin torus.
 
 
+# Analysing the results
+At first glance when comparing the graphs, it's quite obvious that there is a heavy drop in fps up till around iteration 20, after that it becomes more stable, yet it still slowly drops in fps for each iteration that comes after.
+When comparing the zoomed in graph (at 40) from the box with the thin torus it becomes quite clear that the box has a solid 80 frames per second more at 100 iterations. The thin torus is a lot heavier.
+I decided to do the hollowed box again but this time instead of doing 100 iterations, it goes up to 500.
 
-The graphs are all very identical, even though the shapes are quite different from each other. 
+### Hollowed cube, at 500 iterations
 
+<img width="420" alt="image" src="https://user-images.githubusercontent.com/49477924/233799975-84a39c9f-f5f8-4fb9-b62c-ae64684069e6.png"><br>
 
+This graph has been zoomed in by around 50 iterations, and it becomes quite clear that after 90 iterations it stabilizes at a solid 96fps.
+I decided to do one last test to see how where the limit of raymarching is, Instead of a 10x10x10 surrounding box, I made it infinite.<br>
+<img width="420" alt="image" src="https://user-images.githubusercontent.com/49477924/233800126-fb8bbd92-cff6-4137-8cd5-664caf98abc9.png"><br>
+<img width="420" alt="image" src="https://user-images.githubusercontent.com/49477924/233800615-cf7b7638-e76e-4c42-a9e4-680b99c764e1.png">
+<img width="420" alt="image" src="https://user-images.githubusercontent.com/49477924/233800648-323ec529-2570-4aac-b9fa-27cfc891482a.png"><br>
+Based on these graphs it becomes really clear where the limit is, in the zoomed in graph you can see at itteration 130 it becomes almost a straight line running smooth 65fps.
 
 
 # Conclusion
 
 
+
+# Resources
+
+
+
+### Mandelbulb
 Oh, and here is a mandelbulb, which crashes my gpu almost instantly when I get any closer to it!
 ![image](https://user-images.githubusercontent.com/49477924/233784679-68c49a2d-abc0-4d56-9669-f88af18c18af.png)
