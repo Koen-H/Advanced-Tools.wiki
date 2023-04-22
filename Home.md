@@ -18,8 +18,6 @@ As you can see in the image, the point that intersects with an object is a bit i
 Using a SDF you are able to get a way more accurate result and as you can see by the red dots, it required less points as well. The accuracy can be set manually by setting the min distance required of what is considered an intersection with the object. Do note that a higher accuracy will make a lot of poitns once it gets close to the intersection.
 
 # Signed Distance Functions (SDF)
-
-# Signed Distance Functions (SDF)
 Distance functions are mathematical functions that can be used to get the distance between a point in 3D space and a surface or object in that space.
 In raymarching distance functions are used to render the 3D scenes. After a march a SDF is used to determine the distance with the objects within the scene.
 
