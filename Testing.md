@@ -1,6 +1,6 @@
 ## Testing
 
-I'll be testing different geometries rendered with the raymarching shader. Now ofcourse, just one geometry wouldn't provide much of a result, therefore I'll be rendering a whole lot of them at once.
+I'll be testing different geometries rendered with the raymarching shader. Now ofcourse, just one geometry wouldn't provide much of a result, therefore I'll be rendering them multiple times at once.
 I'll slowly increase the amount of iterations the raymarching shader is allowed and calculate the average fps during that iteration.
 
 
@@ -12,11 +12,16 @@ The testing will be performed on my laptop, with a 4k screen attached to it.<br>
 -3840 x 2160 (119Hz)<br>
 
 ## Testing tools
-To test this I've made a raymarching shader in unity, following [this tutorial](https://www.youtube.com/watch?v=oPnft4z9iJs&list=PL3POsQzaCw53iK_EhOYR39h1J9Lvg-m-g). I've setup a fps recorder that will be able to track the average fps, which can be tweened to be more accurate based on the amount of seconds each iteration should take.
+To test this I've made a raymarching shader in unity following [this tutorial](https://www.youtube.com/watch?v=oPnft4z9iJs&list=PL3POsQzaCw53iK_EhOYR39h1J9Lvg-m-g) and have these variables changeable through the inspector.<br><img width="400" alt="image" src="https://user-images.githubusercontent.com/49477924/233801767-60dd4edc-7030-4a2c-86d9-a052dfef8a26.png"><br> I've setup a fps recorder that will be able to track the average fps, which can be tweened to be more accurate based on the amount of seconds each iteration should take.
 To make the graphs, I've imported a unity package from [here](https://github.com/codemaker2015/Line-Graph) and made a bunch of adjustments to make it fit for my needs.
+<br>
+Example of how the one test generate:<br>
+![graphshowcase](https://user-images.githubusercontent.com/49477924/233801705-ca583e90-c6fe-4413-9b70-5880168cea37.gif)<br>
+Note that the graph is incorrect and sped up just for showcasing the tool!
 
 
-#Results
+
+# Results
 ### The first test was done on the hollowed cube.
 ```
 float distanceField(float3 p) {
@@ -103,9 +108,20 @@ Based on these graphs it becomes really clear where the limit is, in the zoomed 
 
 
 # Resources
+To help understand the raymarching technique I made use of the following resources:<br>
+[How to Make 3D Fractals](https://www.youtube.com/watch?v=svLzmFuSBhk)<br>
+[Marble Marcher - A Fractal Physics Game](https://www.youtube.com/watch?v=9U0XVdvQwAI)<br>
+[Coding Adventure: Ray Marching](https://www.youtube.com/watch?v=Cp5WWtMoeKg)<br>
+[Ray Marching for Dummies!](https://www.youtube.com/watch?v=PGtv-dBi2wE)<br>
+[Raymarching Shader - Unity CG/C# Tutorial](https://www.youtube.com/watch?v=oPnft4z9iJs&list=PL3POsQzaCw53iK_EhOYR39h1J9Lvg-m-g)
+[Ray Marching Simple Shapes](https://www.youtube.com/watch?v=Ff0jJyyiVyw)
+[Ray Marching, and making 3D Worlds with Math](https://www.youtube.com/watch?v=BNZtUB7yhX4)
+[iquilezles.org - Distfunctions](https://iquilezles.org/articles/distfunctions/)
+[jamie-wong.com - Ray Marching signed Distance function](https://jamie-wong.com/2016/07/15/ray-marching-signed-distance-functions/)
+[adrianb.io - Raymarching]https://adrianb.io/2016/10/01/raymarching.html
 
-
+Did these resources help me create the raymarching shader? Yes and no. While some of it helped me create a raymarching shader (see other shader in project). Others helped me actually understand the concept behind it.
 
 ### Mandelbulb
-Oh, and here is a mandelbulb, which crashes my gpu almost instantly when I get any closer to it!
+Oh, and here is a mandelbulb, it crashes my gpu almost instantly when I get any closer to it!
 ![image](https://user-images.githubusercontent.com/49477924/233784679-68c49a2d-abc0-4d56-9669-f88af18c18af.png)
