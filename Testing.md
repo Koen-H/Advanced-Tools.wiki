@@ -118,7 +118,7 @@ To help understand the raymarching technique I made use of the following resourc
 [Ray Marching, and making 3D Worlds with Math](https://www.youtube.com/watch?v=BNZtUB7yhX4)
 [iquilezles.org - Distfunctions](https://iquilezles.org/articles/distfunctions/)
 [jamie-wong.com - Ray Marching signed Distance function](https://jamie-wong.com/2016/07/15/ray-marching-signed-distance-functions/)
-[adrianb.io - Raymarching]https://adrianb.io/2016/10/01/raymarching.html
+[adrianb.io - Raymarching](https://adrianb.io/2016/10/01/raymarching.html)
 
 Did these resources help me create the raymarching shader? Yes and no. While some of it helped me create a raymarching shader (see other shader in project). Others helped me actually understand the concept behind it.
 
