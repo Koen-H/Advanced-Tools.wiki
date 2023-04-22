@@ -102,9 +102,14 @@ I decided to do one last test to see how where the limit of raymarching is, Inst
 <img width="420" alt="image" src="https://user-images.githubusercontent.com/49477924/233800648-323ec529-2570-4aac-b9fa-27cfc891482a.png"><br>
 Based on these graphs it becomes really clear where the limit is, in the zoomed in graph you can see at itteration 130 it becomes almost a straight line running smooth 65fps.
 
+### One final test
+After making the hollowed cube infinite, I accidently tweaked the ball a little too much resultin in diamon shapes instead of a hollowed box and noticed a huge frame drop. I decided to do one more test based on this geometry which I can already tell, won't get far in iterations while maintaining high fps...<br>
+<img width="420" alt="image" src="https://user-images.githubusercontent.com/49477924/233803908-21e6a0a7-678b-4325-b6cf-3b223cea0175.png">
+<img width="420" alt="image" src="https://user-images.githubusercontent.com/49477924/233804064-b97f24de-072e-4731-816a-1664c9b5f39d.png"><br>
+I've zoomed in the graph to iteration 20, and it becomes very clear very fast that the framerate drops rapidly, on iteration 80it's already on 37fps and it's still dropping...
 
 # Conclusion
-
+After testing the raymarching shader and observing the FPS based on the geometry and iteration treshold, I can conclude that the treshold does not matter that much for simple shapes, such as torus, hollowed cubes and boxes themselves. However in the last example it becomes very clear how much the treshold can affect the framerate, why this is the case is shown below in another beautiful example drawing.
 
 
 # Resources
