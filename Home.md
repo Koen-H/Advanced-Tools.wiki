@@ -152,7 +152,7 @@ Here the sphere smoothly appears when it intersects with the cube.
 
 There are a whole lot more distance function available. However, those are beyond my scope.
 
-# Testing
+## Testing
 
 I'll be testing different geometries rendered with the raymarching shader. Now ofcourse, just one geometry wouldn't provide much of a result, therefore I'll be rendering them multiple times at once.
 I'll slowly increase the amount of iterations the raymarching shader is allowed and calculate the average fps during that iteration.
@@ -256,8 +256,16 @@ I decided to do one last test to see how where the limit of raymarching is, Inst
 <img width="420" alt="image" src="https://user-images.githubusercontent.com/49477924/233800648-323ec529-2570-4aac-b9fa-27cfc891482a.png"><br>
 Based on these graphs it becomes really clear where the limit is, in the zoomed in graph you can see at itteration 130 it becomes almost a straight line running smooth 65fps.
 
+### One final test
+After making the hollowed cube infinite, I accidently tweaked the ball a little too much resultin in diamon shapes instead of a hollowed box and noticed a huge frame drop. I decided to do one more test based on this geometry which I can already tell, won't get far in iterations while maintaining high fps...<br>
+<img width="420" alt="image" src="https://user-images.githubusercontent.com/49477924/233803908-21e6a0a7-678b-4325-b6cf-3b223cea0175.png">
+<img width="420" alt="image" src="https://user-images.githubusercontent.com/49477924/233804064-b97f24de-072e-4731-816a-1664c9b5f39d.png"><br>
+I've zoomed in the graph to iteration 20, and it becomes very clear very fast that the framerate drops rapidly, on iteration 80it's already on 37fps and it's still dropping...
 
 # Conclusion
+After testing the raymarching shader and observing the FPS based on the geometry and iteration treshold, I can conclude that the treshold does not matter that much for simple shapes, such as torus, hollowed cubes and boxes themselves. However in the last example it becomes very clear how much the treshold can affect the framerate, why this is the case is shown below in another beautiful example drawing.<br>
+<img width="1154" alt="image" src="https://user-images.githubusercontent.com/49477924/233805491-ff9f12e9-b4de-46b3-8200-a12a2008cfd8.png"><br>
+In this drawing, it becomes quite clear that whenever a ray goes past a diamond, a lot of small steps are made causing a whole lot of small calculations. It might be possible that this ray doesn't hit a diamond for a very long distance, or not at all. For this you could tweak the accuracy a bit or shorten the maximum distance of the ray.
 
 
 
@@ -279,3 +287,4 @@ Did these resources help me create the raymarching shader? Yes and no. While som
 ### Mandelbulb
 Oh, and here is a mandelbulb, it crashes my gpu almost instantly when I get any closer to it!
 ![image](https://user-images.githubusercontent.com/49477924/233784679-68c49a2d-abc0-4d56-9669-f88af18c18af.png)
+
