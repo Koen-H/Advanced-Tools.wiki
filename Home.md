@@ -261,20 +261,22 @@ After making the hollowed cube infinite, I accidently tweaked the ball a little 
 I've zoomed in the graph to iteration 20, and it becomes very clear very fast that the framerate drops rapidly, on iteration 80it's already on 37fps and it's still dropping...
 
 # Conclusion
+The goal of this project was to learn about raymarching shader and how effectively it can render geometries on different itteratation tresholds.
 After testing the raymarching shader and observing the FPS based on the geometry and iteration treshold, I can conclude that the treshold does not matter that much for simple shapes, such as torus, hollowed cubes and boxes themselves. However in the last example it becomes very clear how much the treshold can affect the framerate, why this is the case is shown below in another beautiful example drawing.<br>
 <img width="1154" alt="image" src="https://user-images.githubusercontent.com/49477924/233805491-ff9f12e9-b4de-46b3-8200-a12a2008cfd8.png"><br>
 In this drawing, it becomes quite clear that whenever a ray goes past a diamond, a lot of small steps are made causing a whole lot of small calculations. It might be possible that this ray doesn't hit a diamond for a very long distance, or not at all. For this you could tweak the accuracy a bit or shorten the maximum distance of the ray.
 
-
+# Future work?
+In the future I would love to get fractals to work within the raymarching shader (I tried, but deadline got close) such as the mandelbulb. The raymarching technique seems to not be that popular yet but it's slowly getting more attention. In the future I would like to add collisions to the raymarching shader [(and make a game with it)](https://www.youtube.com/watch?v=9U0XVdvQwAI) as it's something I found very interesting to play around with.
 
 # Resources
 To help understand the raymarching technique I made use of the following resources:<br>
+[Ray Marching for Dummies!](https://www.youtube.com/watch?v=PGtv-dBi2wE)<br>
+[Coding Adventure: Ray Marching](https://www.youtube.com/watch?v=Cp5WWtMoeKg)<br>
+[Ray Marching Simple Shapes](https://www.youtube.com/watch?v=Ff0jJyyiVyw)<br>
+[Raymarching Shader - Unity CG/C# Tutorial](https://www.youtube.com/watch?v=oPnft4z9iJs&list=PL3POsQzaCw53iK_EhOYR39h1J9Lvg-m-g)<br>
 [How to Make 3D Fractals](https://www.youtube.com/watch?v=svLzmFuSBhk)<br>
 [Marble Marcher - A Fractal Physics Game](https://www.youtube.com/watch?v=9U0XVdvQwAI)<br>
-[Coding Adventure: Ray Marching](https://www.youtube.com/watch?v=Cp5WWtMoeKg)<br>
-[Ray Marching for Dummies!](https://www.youtube.com/watch?v=PGtv-dBi2wE)<br>
-[Raymarching Shader - Unity CG/C# Tutorial](https://www.youtube.com/watch?v=oPnft4z9iJs&list=PL3POsQzaCw53iK_EhOYR39h1J9Lvg-m-g)<br>
-[Ray Marching Simple Shapes](https://www.youtube.com/watch?v=Ff0jJyyiVyw)<br>
 [Ray Marching, and making 3D Worlds with Math](https://www.youtube.com/watch?v=BNZtUB7yhX4)<br>
 [iquilezles.org - Distfunctions](https://iquilezles.org/articles/distfunctions/)<br>
 [jamie-wong.com - Ray Marching signed Distance function](https://jamie-wong.com/2016/07/15/ray-marching-signed-distance-functions/)<br>
@@ -283,6 +285,6 @@ To help understand the raymarching technique I made use of the following resourc
 Did these resources help me create the raymarching shader? Yes and no. While some of it helped me create a raymarching shader (see other shader in project). Others helped me actually understand the concept behind it.
 
 ### Mandelbulb
-Oh, and here is a mandelbulb, it crashes my gpu almost instantly when I get any closer to it!
+Oh, and here is a mandelbulb, it crashes my gpu almost instantly when I get any closer to it, but still fascinating to look at!
 ![image](https://user-images.githubusercontent.com/49477924/233784679-68c49a2d-abc0-4d56-9669-f88af18c18af.png)
 
