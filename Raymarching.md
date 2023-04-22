@@ -16,15 +16,3 @@ As you can see in the image, the point that intersects with an object is a bit i
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/49477924/233776671-82fd17d1-8bc1-4dcf-bb33-f78c81addcb2.png">
 
 Using a SDF you are able to get a way more accurate result and as you can see by the red dots, it required less points as well. The accuracy can be set manually by setting the min distance required of what is considered an intersection with the object. Do note that a higher accuracy will make a lot of poitns once it gets close to the intersection.
-
-
-
-
-Raymarching is a 3d rendering technique used in real-time graphical applications.
-The technique goes as follow:
-A ray is sent out of the camera's position in the direction of a pixel. 
-The ray will then march forward in small steps, after each step it will calculate the distance to the surface of any object within the scene. 
-If the ray hits something, it will return the color (with lighting) of the object that has been hit. 
-If it does not hit a object before reaching the maximimum distance/steps, the color of the background/skybox will be returned instead.
-
-Raymarching traces rays through a continuous function that defines the geometry of the scene. This allows for more complex shapes and surfaces to be represented, such as fractals, smooth curves, and other non-analytical objects that are difficulty to represent with traditional geometric primitives.
