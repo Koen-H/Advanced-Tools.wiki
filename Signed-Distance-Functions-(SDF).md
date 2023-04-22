@@ -2,7 +2,7 @@
 Distance functions are mathematical functions that can be used to get the distance between a point in 3D space and a surface or object in that space.
 In raymarching distance functions are used to render the 3D scenes. After a march a SDF is used to determine the distance with the objects within the scene.
 
-SDF can be used to represent a wide variety of objects, a few examples shown below:
+SDF can be used to represent a wide variety of objects, a few examples are shown below:
 ### Sphere 
 ```
 float sdSphere( float3 p, float s )
@@ -51,7 +51,7 @@ float sdHexPrism(float3 p, float2 h)
 ```
 ## Distance Function Operators
 It's possible to combine multiple SDF together using distance function operators.
-
+These Distance function operators are used to measure the distance or similarity between two objects.
 In the following examples, I showcase my scene which has a box (d1) and a sphere (d2) where the sphere is one unit higher on the Y axis.
 
 
@@ -128,3 +128,7 @@ float opIS(float d1, float d2, float k) {
 ![boxspheresmoothIntersection](https://user-images.githubusercontent.com/49477924/233614548-53b8631e-77f2-4ac3-8ab0-c51178e798ed.gif)
 
 Here the sphere smoothly appears when it intersects with the cube.
+
+
+
+There are a whole lot more distance function available. However, those are beyond my scope.
