@@ -11,11 +11,12 @@ In raymarching we "march" along the ray until we find the point that intersects 
 
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/49477924/233776731-4a889f44-54d8-42db-96cd-839653783070.png">
 
-As you can see in the image, the point that intersects with an object is a bit inaccurate, to make it more accurate we can use SDF. Instead of moving the same amount of distance for each point, we use a SDF to get the distance to the closest objects in the scene. This will return a safe distance we can use to march further along the ray without intersecting an object for the next point.
+### Sphere tracing
+As you can see in the image, the point that intersects with an object is a bit inaccurate, to make it more accurate we can use sphere tracing. Instead of moving the same amount of distance for each point, we use a SDF to get the distance to the closest objects in the scene. This will return a safe distance we can use to march further along the ray without intersecting an object for the next point.
 
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/49477924/233776671-82fd17d1-8bc1-4dcf-bb33-f78c81addcb2.png">
 
-Using a SDF you are able to get a way more accurate result and as you can see by the red dots, it required less points as well. The accuracy can be set manually by setting the min distance required of what is considered an intersection with the object. Do note that a higher accuracy will make a lot of poitns once it gets close to the intersection.
+With sphere tracing we are able to get a way more accurate result and as you can see by the red dots, it required less calculations as well. The accuracy can be set manually by setting the min distance required of what is considered an intersection with the object. Do note that a higher accuracy will make a lot of steps once it gets close to the intersection. 
 
 # Signed Distance Functions (SDF)
 Distance functions are mathematical functions that can be used to get the distance between a point in 3D space and a surface or object in that space.
@@ -272,6 +273,7 @@ In the future I would love to get fractals to work within the raymarching shader
 # Resources
 To help understand the raymarching technique I made use of the following resources:<br>
 [Ray Marching for Dummies!](https://www.youtube.com/watch?v=PGtv-dBi2wE)<br>
+[GPU Ray Marching of Distance Fields](http://www2.imm.dtu.dk/pubdb/edoc/imm6392.pdf)<br>
 [Coding Adventure: Ray Marching](https://www.youtube.com/watch?v=Cp5WWtMoeKg)<br>
 [Ray Marching Simple Shapes](https://www.youtube.com/watch?v=Ff0jJyyiVyw)<br>
 [Raymarching Shader - Unity CG/C# Tutorial](https://www.youtube.com/watch?v=oPnft4z9iJs&list=PL3POsQzaCw53iK_EhOYR39h1J9Lvg-m-g)<br>
